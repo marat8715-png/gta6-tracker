@@ -1,69 +1,113 @@
 Найдено статей из RSS: 19
 
 → Проверяю: GTA VI не успели выпустить на ПК, но для неё уже делают взро
-  Возраст статьи: 7 ч.
-  ✅ Опубликовано!
-
-→ Проверяю: Take‑Two потребовала от GitHub отключить 12 репозиториев с н
-  Возраст статьи: 10 ч.
-  ✅ Опубликовано!
+  Skip: уже публиковалось
 
 → Проверяю: GTA VI стала игрой года и собрала рекордное число побед в пр
+  Skip: уже публиковалось
+
+→ Проверяю: Take‑Two потребовала от GitHub отключить 12 репозиториев с н
   Skip: уже публиковалось
 
 → Проверяю: Зельник не справляется: ПК-порт VODKA для Grand Theft Auto 6
   Skip: уже публиковалось
 
 → Проверяю: GTA 6 на ПК уже работает быстрее, чем на PS5: фанатская сбор
-  Возраст статьи: 4 ч.
-  ✅ Опубликовано!
-
-→ Проверяю: Онлайн-режим для GTA VI появится не раньше лета 2027 года - 
-  Возраст статьи: 3 ч.
-  ✅ Опубликовано!
+  Skip: уже публиковалось
 
 → Проверяю: GTA VI на ПК: игрок утверждает, что прошел сюжетную кампанию
   Skip: уже публиковалось
 
-→ Проверяю: Продажи Grand Theft Auto 6 менее чем за месяц превысили 61 м
-  Возраст статьи: 11 ч.
-  ✅ Опубликовано!
-
-→ Проверяю: Не обзор GTA VI. Впечатления от первых часов игры - BIG GEEK
-  Возраст статьи: 658 ч.
-  Skip: слишком старая (>48ч)
-
-→ Проверяю: Grand Theft Auto | GTA 6 - MAX
+→ Проверяю: GTA 6 лишилась статуса лучшей игры в истории — один отзыв об
   Skip: уже публиковалось
 
-→ Проверяю: 6 серьезных проблем GTA 6 - VK Play
-  Возраст статьи: 8 ч.
-  ✅ Опубликовано!
+→ Проверяю: Онлайн-режим для GTA VI появится не раньше лета 2027 года - 
+  Skip: уже публиковалось
 
-→ Проверяю: Rockstar пора реагировать - неофициальный порт GTA 6 для ПК 
-  Возраст статьи: 6 ч.
-  ✅ Опубликовано!
+→ Проверяю: Продажи Grand Theft Auto 6 менее чем за месяц превысили 61 м
+  Skip: уже публиковалось
+
+→ Проверяю: Не обзор GTA VI. Впечатления от первых часов игры - BIG GEEK
+  Возраст статьи: 665 ч.
+  Skip: слишком старая (>48ч)
 
 → Проверяю: Топ-менеджер Epic Games заявил, что ИИ сможет создать аналог
   Skip: уже публиковалось
 
-→ Проверяю: Epic Games: генеративный ИИ может сделать собственную GTA VI
-  Skip: уже публиковалось
+→ Проверяю: Экс-разработчик Rockstar считает, что пиратские порты GTA VI
+  Возраст статьи: 7 ч.
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 540, in _make_request
+    response = conn.getresponse()
+               ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connection.py", line 664, in getresponse
+    httplib_response = super().getresponse()
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/http/client.py", line 1443, in getresponse
+    response.begin()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/http/client.py", line 337, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/http/client.py", line 298, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/socket.py", line 718, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/ssl.py", line 1327, in recv_into
+    return self.read(nbytes, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/ssl.py", line 1179, in read
+    return self._sslobj.read(len, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TimeoutError: The read operation timed out
 
-→ Проверяю: GTA 6 против всех — достоин ли новый хит Rockstar Games вось
-  Skip: уже публиковалось
+The above exception was the direct cause of the following exception:
 
-→ Проверяю: Главные проекты Rockstar Games на 2027 год включают GTA 6 On
-  Skip: уже публиковалось
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 837, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/retry.py", line 519, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/util.py", line 39, in reraise
+    raise value
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 783, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 542, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 373, in _raise_timeout
+    raise ReadTimeoutError(
+urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=10)
 
-→ Проверяю: Grand Theft Auto 6 разошлась тиражом в 60 миллионов копий за
-  Skip: уже публиковалось
+During handling of the above exception, another exception occurred:
 
-→ Проверяю: В достижениях GTA VI нашли отсылки сразу к нескольким голлив
-  Skip: уже публиковалось
-
-→ Проверяю: В неофициальный ПК-порт GTA 6 добавили моды с откровенными с
-  Возраст статьи: 4 ч.
-  ✅ Опубликовано!
-
-=== Итого опубликовано: 8 новостей ===
+Traceback (most recent call last):
+  File "/home/runner/work/gta6-tracker/gta6-tracker/post_news.py", line 128, in <module>
+    main()
+  File "/home/runner/work/gta6-tracker/gta6-tracker/post_news.py", line 115, in main
+    result = post(item)
+             ^^^^^^^^^^
+  File "/home/runner/work/gta6-tracker/gta6-tracker/post_news.py", line 88, in post
+    r = requests.post(
+        ^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/api.py", line 134, in post
+    return request("post", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/adapters.py", line 742, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=10)
