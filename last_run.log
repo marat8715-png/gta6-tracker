@@ -1,105 +1,73 @@
-Найдено статей из RSS: 18
+Найдено статей из RSS: 20
 
-→ Проверяю: ПК‑мод GTA VI под названием Vodka удалили с GitHub по требов
-  Возраст статьи: 7 ч.
-Traceback (most recent call last):
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 783, in urlopen
-    response = self._make_request(
-               ^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 494, in _make_request
-    raise new_e
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 470, in _make_request
-    self._validate_conn(conn)
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 1115, in _validate_conn
-    conn.connect()
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connection.py", line 904, in connect
-    wrapped_socket, is_verified = _ssl_wrap_socket_and_match_hostname(
-                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connection.py", line 1106, in _ssl_wrap_socket_and_match_hostname
-    ssl_sock = ssl_wrap_socket(
-               ^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/ssl_.py", line 437, in ssl_wrap_socket
-    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/ssl_.py", line 481, in _ssl_wrap_socket_impl
-    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/ssl.py", line 517, in wrap_socket
-    return self.sslsocket_class._create(
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/ssl.py", line 1117, in _create
-    self.do_handshake()
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/ssl.py", line 1395, in do_handshake
-    self._sslobj.do_handshake()
-ConnectionResetError: [Errno 104] Connection reset by peer
+→ Проверяю: Сухой закон не помог: Take-Two добилась удаления ПК-порта GT
+  Возраст статьи: 13 ч.
+  ✅ Опубликовано!
 
-During handling of the above exception, another exception occurred:
+→ Проверяю: Гайд Grand Theft Auto 6 (ГТА 6) — где найти все 16 машин кол
+  Возраст статьи: 12 ч.
+  ✅ Опубликовано!
 
-Traceback (most recent call last):
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/adapters.py", line 696, in send
-    resp = conn.urlopen(
-           ^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 837, in urlopen
-    retries = retries.increment(
-              ^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/retry.py", line 519, in increment
-    raise reraise(type(error), error, _stacktrace)
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/util.py", line 38, in reraise
-    raise value.with_traceback(tb)
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 783, in urlopen
-    response = self._make_request(
-               ^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 494, in _make_request
-    raise new_e
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 470, in _make_request
-    self._validate_conn(conn)
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 1115, in _validate_conn
-    conn.connect()
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connection.py", line 904, in connect
-    wrapped_socket, is_verified = _ssl_wrap_socket_and_match_hostname(
-                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connection.py", line 1106, in _ssl_wrap_socket_and_match_hostname
-    ssl_sock = ssl_wrap_socket(
-               ^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/ssl_.py", line 437, in ssl_wrap_socket
-    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/ssl_.py", line 481, in _ssl_wrap_socket_impl
-    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/ssl.py", line 517, in wrap_socket
-    return self.sslsocket_class._create(
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/ssl.py", line 1117, in _create
-    self.do_handshake()
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/ssl.py", line 1395, in do_handshake
-    self._sslobj.do_handshake()
-urllib3.exceptions.ProtocolError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+→ Проверяю: Порт GTA 6 Vodka обновляют даже после запретов Take-Two - Ig
+  Возраст статьи: 12 ч.
+  ✅ Опубликовано!
 
-During handling of the above exception, another exception occurred:
+→ Проверяю: GTA 6 установит новую планку качества не только для серии, н
+  Возраст статьи: 10 ч.
+  ✅ Опубликовано!
 
-Traceback (most recent call last):
-  File "/home/runner/work/gta6-tracker/gta6-tracker/post_news.py", line 128, in <module>
-    main()
-  File "/home/runner/work/gta6-tracker/gta6-tracker/post_news.py", line 115, in main
-    result = post(item)
-             ^^^^^^^^^^
-  File "/home/runner/work/gta6-tracker/gta6-tracker/post_news.py", line 88, in post
-    r = requests.post(
-        ^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/api.py", line 134, in post
-    return request("post", url, data=data, json=json, **kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/api.py", line 71, in request
-    return session.request(method=method, url=url, **kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/sessions.py", line 651, in request
-    resp = self.send(prep, **send_kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/sessions.py", line 784, in send
-    r = adapter.send(request, **kwargs)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/adapters.py", line 711, in send
-    raise ConnectionError(err, request=request)
-requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+→ Проверяю: GTA VI стала игрой года и собрала рекордное число побед в пр
+  Skip: уже публиковалось
+
+→ Проверяю: Вслед за Томом Харди: в GTA 6 надолго застряла и супермодель
+  Возраст статьи: 8 ч.
+  ✅ Опубликовано!
+
+→ Проверяю: GTA VI: игра снова отложена... Смотрите новый трейлер! - Sor
+  Skip: уже публиковалось
+
+→ Проверяю: Да, так можно было: Grand Theft Auto 6 показала 114 FPS на в
+  Skip: уже публиковалось
+
+→ Проверяю: В GTA 6 пошел снег, но только для моддеров - Techora.ru
+  Skip: уже публиковалось
+
+→ Проверяю: GTA VI показали в стиле 16-битной игры для Super Nintendo - 
+  Skip: уже публиковалось
+
+→ Проверяю: «Не разговаривай так с моей девушкой!» — актёр GTA VI пожало
+  Возраст статьи: 12 ч.
+  ✅ Опубликовано!
+
+→ Проверяю: Бывший разработчик Rockstar считает, что GTA 6 станет послед
+  Возраст статьи: 10 ч.
+  ✅ Опубликовано!
+
+→ Проверяю: GTA 6 запретили еще в одной стране — уже в третьей - VK Play
+  Возраст статьи: 79 ч.
+  Skip: слишком старая (>48ч)
+
+→ Проверяю: Инсайдер раскрыл новые планы Rockstar Games по поддержке GTA
+  Skip: уже публиковалось
+
+→ Проверяю: ПК-порт GTA 6 под ударом: Take-Two снесла VODKA и 2400 копий
+  Skip: уже публиковалось
+
+→ Проверяю: GTA 6 — как зарегистрировать танк, лодку и вообще любой тран
+  Skip: уже публиковалось
+
+→ Проверяю: Grand Theft Auto VI продолжает приносить Rockstar Games огро
+  Возраст статьи: 6 ч.
+  ✅ Опубликовано!
+
+→ Проверяю: Либерти-Сити, Вайс-Сити и Лос-Сантос на одной карте – фанаты
+  Skip: уже публиковалось
+
+→ Проверяю: Полицейские в GTA 6 хуже, чем в GTA 5: почему игроки недовол
+  Skip: уже публиковалось
+
+→ Проверяю: Rockstar уже работает над Red Dead Redemption 3 — бывший сот
+  Возраст статьи: 9 ч.
+  ✅ Опубликовано!
+
+=== Итого опубликовано: 9 новостей ===
