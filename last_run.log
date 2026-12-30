@@ -1,14 +1,19 @@
 Найдено статей из RSS: 19
 
-→ Проверяю: Актер, обвинивший Rockstar в использовании своей внешности д
-  Возраст статьи: 11 ч.
+→ Проверяю: Фанаты GTA 6 изучают вырезанный контент - Igromania.ru
+  Возраст статьи: 6 ч.
   ✅ Опубликовано!
 
-→ Проверяю: Актёр из Grand Theft Auto 6 просил Rockstar снять фильм по G
-  Skip: уже публиковалось
+→ Проверяю: Актер, обвинивший Rockstar в использовании своей внешности д
+  Возраст статьи: 19 ч.
+  ✅ Опубликовано!
+
+→ Проверяю: В GTA 6 Rockstar усложнила поддержание отношений Джейсона и 
+  Возраст статьи: 5 ч.
+  ✅ Опубликовано!
 
 → Проверяю: GTA VI стала игрой года и собрала рекордное число побед в пр
-  Возраст статьи: 459 ч.
+  Возраст статьи: 466 ч.
   Skip: слишком старая (>48ч)
 
 → Проверяю: Гайд Grand Theft Auto 6 (ГТА 6) — участвовать ли в съёмках в
@@ -17,127 +22,50 @@
 → Проверяю: Вышло обновление Vodka Continued v1.1.3 GTA 6 для ПК — натив
   Skip: уже публиковалось
 
-→ Проверяю: Продажи GTA 6, с релиза которой прошло чуть больше месяца, с
-  Возраст статьи: 8 ч.
+→ Проверяю: Неофициальный ПК порт GTA VI от cnf выдаёт 79 FPS в 1080p с 
+  Возраст статьи: 32 ч.
   ✅ Опубликовано!
 
-→ Проверяю: Rockstar пытается решить одну из главных проблем графики GTA
+→ Проверяю: Актёр из Grand Theft Auto 6 просил Rockstar снять фильм по G
   Skip: уже публиковалось
 
 → Проверяю: Гайд Grand Theft Auto 6 (ГТА 6) — стоит ли платить за кроссо
   Skip: уже публиковалось
 
 → Проверяю: GTA VI бьет рекорды продаж и популярности - BBC
-  Возраст статьи: 963 ч.
+  Возраст статьи: 970 ч.
   Skip: слишком старая (>48ч)
 
-→ Проверяю: В GTA 6 нашли ещё одно скрытое изменение - Igromania.ru
-  Возраст статьи: 4 ч.
+→ Проверяю: В GTA 6 тайно понерфили отношения героев — теперь они портят
+  Возраст статьи: 8 ч.
   ✅ Опубликовано!
 
-→ Проверяю: Актер GTA 6 назвал видеоигры «пустой тратой времени» - VK Pl
-  Skip: уже публиковалось
+→ Проверяю: В GTA VI скрытно ужесточили систему отношений героев на фоне
+  Возраст статьи: 8 ч.
+  ✅ Опубликовано!
 
 → Проверяю: Аналитики: спустя полтора месяца GTA VI уже обогнала по прод
-  Возраст статьи: 5 ч.
-Traceback (most recent call last):
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 783, in urlopen
-    response = self._make_request(
-               ^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 494, in _make_request
-    raise new_e
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 470, in _make_request
-    self._validate_conn(conn)
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 1115, in _validate_conn
-    conn.connect()
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connection.py", line 904, in connect
-    wrapped_socket, is_verified = _ssl_wrap_socket_and_match_hostname(
-                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connection.py", line 1106, in _ssl_wrap_socket_and_match_hostname
-    ssl_sock = ssl_wrap_socket(
-               ^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/ssl_.py", line 437, in ssl_wrap_socket
-    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/ssl_.py", line 481, in _ssl_wrap_socket_impl
-    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/ssl.py", line 517, in wrap_socket
-    return self.sslsocket_class._create(
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/ssl.py", line 1117, in _create
-    self.do_handshake()
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/ssl.py", line 1395, in do_handshake
-    self._sslobj.do_handshake()
-ConnectionResetError: [Errno 104] Connection reset by peer
+  Возраст статьи: 13 ч.
+  ✅ Опубликовано!
 
-During handling of the above exception, another exception occurred:
+→ Проверяю: Актёр GTA 6 подал в суд на Rockstar из-за внешности Буби Айк
+  Возраст статьи: 6 ч.
+  ✅ Опубликовано!
 
-Traceback (most recent call last):
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/adapters.py", line 696, in send
-    resp = conn.urlopen(
-           ^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 837, in urlopen
-    retries = retries.increment(
-              ^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/retry.py", line 519, in increment
-    raise reraise(type(error), error, _stacktrace)
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/util.py", line 38, in reraise
-    raise value.with_traceback(tb)
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 783, in urlopen
-    response = self._make_request(
-               ^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 494, in _make_request
-    raise new_e
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 470, in _make_request
-    self._validate_conn(conn)
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 1115, in _validate_conn
-    conn.connect()
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connection.py", line 904, in connect
-    wrapped_socket, is_verified = _ssl_wrap_socket_and_match_hostname(
-                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connection.py", line 1106, in _ssl_wrap_socket_and_match_hostname
-    ssl_sock = ssl_wrap_socket(
-               ^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/ssl_.py", line 437, in ssl_wrap_socket
-    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/ssl_.py", line 481, in _ssl_wrap_socket_impl
-    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/ssl.py", line 517, in wrap_socket
-    return self.sslsocket_class._create(
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/ssl.py", line 1117, in _create
-    self.do_handshake()
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/ssl.py", line 1395, in do_handshake
-    self._sslobj.do_handshake()
-urllib3.exceptions.ProtocolError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+→ Проверяю: Rockstar исправит одну из самых раздражающих проблем GTA 6 -
+  Skip: уже публиковалось
 
-During handling of the above exception, another exception occurred:
+→ Проверяю: Слух: Rockstar готовит изменение для Grand Theft Auto VI, о 
+  Skip: уже публиковалось
 
-Traceback (most recent call last):
-  File "/home/runner/work/gta6-tracker/gta6-tracker/post_news.py", line 128, in <module>
-    main()
-  File "/home/runner/work/gta6-tracker/gta6-tracker/post_news.py", line 115, in main
-    result = post(item)
-             ^^^^^^^^^^
-  File "/home/runner/work/gta6-tracker/gta6-tracker/post_news.py", line 88, in post
-    r = requests.post(
-        ^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/api.py", line 134, in post
-    return request("post", url, data=data, json=json, **kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/api.py", line 71, in request
-    return session.request(method=method, url=url, **kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/sessions.py", line 651, in request
-    resp = self.send(prep, **send_kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/sessions.py", line 784, in send
-    r = adapter.send(request, **kwargs)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/adapters.py", line 711, in send
-    raise ConnectionError(err, request=request)
-requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+→ Проверяю: Rockstar спрятала в GTA 6 настройку, о которой игроки просил
+  Skip: уже публиковалось
+
+→ Проверяю: В GTA 6 нашли возможные остатки механики аренды жилья - Igro
+  Skip: уже публиковалось
+
+→ Проверяю: «Ребята, берите пример с Джейсона»: разработчик RPG о отноше
+  Возраст статьи: 7 ч.
+  ✅ Опубликовано!
+
+=== Итого опубликовано: 9 новостей ===
